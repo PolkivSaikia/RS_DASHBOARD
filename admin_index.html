@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R.S. Trade — Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#1B2430">
+</head>
+<body>
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="mark">RS</div>
+      <div class="wordmark">R.S. Trade</div>
+    </div>
+    <div class="topbar-right">
+      <button class="install-btn" id="installBtn" hidden>Install app</button>
+      <div class="user-block">
+        <div class="user-avatar" id="userAvatar">PS</div>
+        <div class="user-text">
+          <span class="user-name" id="userName">Polkiv Saikia</span>
+          <span class="user-role" id="userRole">MIS admin</span>
+        </div>
+      </div>
+      <button class="icon-btn" id="openNewTab" aria-label="Open in new tab">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+      </button>
+      <button class="icon-btn danger" id="logout" aria-label="Log out">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Company switcher -->
+  <nav class="companybar" id="companybar"></nav>
+
+  <!-- Main layout -->
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="content" id="content">
+      <div class="content-header">
+        <div>
+          <h1 id="pageTitle">Select a sheet</h1>
+          <p class="page-sub" id="pageSub">Choose an item from the sidebar to view its data here.</p>
+        </div>
+      </div>
+
+      <div class="empty-state">
+        <div class="empty-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        </div>
+        <p class="empty-title">Nothing loaded yet</p>
+        <p class="empty-body">Data views for each sheet get built in one at a time. This shell is ready to hold them.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
