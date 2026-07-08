@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R.S. Trade — Sign in</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="login_style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1B2430">
+</head>
+<!-- This is the ONLY page that links the manifest/service worker — the whole app installs from here -->
+
+<body>
+
+  <div class="login-page">
+    <div class="login-card">
+      <div class="brand">
+        <div class="mark">RS</div>
+        <div class="brand-text">
+          <div class="brand-name">R.S. Trade</div>
+          <div class="brand-sub">Workflow dashboard</div>
+        </div>
+      </div>
+
+      <h1>Sign in</h1>
+      <p class="sub">Enter your username and password to continue.</p>
+
+      <form id="loginForm" autocomplete="off">
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="e.g. polkiv_saikia" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password" required>
+        </div>
+
+        <p class="error" id="errorMsg" hidden></p>
+
+        <button type="submit" class="submit-btn">
+          <span>Sign in</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="login_script.js"></script>
+</body>
+</html>
