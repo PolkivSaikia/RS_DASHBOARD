@@ -66,8 +66,14 @@ document.getElementById("openNewTab").onclick = () => {
   console.log("open in new tab clicked");
 };
 
+// PWA: ensure service worker is registered on this page too (safe to call twice — browser reuses the existing registration)
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("service-worker.js").catch(() => {});
+  });
+}
+
 // PWA: show install button when the browser says it's installable
-// (service worker itself is registered once, from login_script.js on the entry page)
 let deferredPrompt;
 const installBtn = document.getElementById("installBtn");
 
